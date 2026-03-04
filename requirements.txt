@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+python-dotenv
+supabase
+numpy
+scikit-learn
+joblib
+groq
+fastmcp
+email-validator
